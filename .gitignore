@@ -1,0 +1,17 @@
+# lockfile 금지 — BomLens build-prep 차별점(lockfile 없는 소스에서 이차 종속성 복원) 검증을 위해
+# lockfile 이 커밋되면 cdxgen 이 그대로 읽어 차별점이 가려진다. 절대 커밋하지 않는다.
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+go.sum
+Gemfile.lock
+Cargo.lock
+poetry.lock
+packages.lock.json
+Package.resolved
+Podfile.lock
+composer.lock
+node_modules/
+build/
+target/
+.gradle/
